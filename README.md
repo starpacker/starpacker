@@ -2,7 +2,7 @@
 
 # Jiahe Ying (应嘉禾)
 
-**Undergraduate Researcher @ Peking University**
+**Undergraduate Researcher @ Peking University** · [Homepage](https://starpacker.github.io/starpacker/)
 
 *AI for Science | Computational Biology | Computational Imaging | Reinforcement Learning*
 
@@ -16,7 +16,7 @@
 
 ## About Me
 
-I am a junior undergraduate student at the **School of Physics, Peking University**. My research lies at the intersection of **artificial intelligence** and **natural sciences**, with a focus on:
+I am a senior undergraduate student at the **School of Physics, Peking University**. My research lies at the intersection of **artificial intelligence** and **natural sciences**, with a focus on:
 
 - **AI for Biology** -- Applying reinforcement learning to biomolecular design (e.g., T-cell receptor optimization)
 - **AI for Physics** -- Benchmarking and building LLM agents for computational imaging and inverse problems
@@ -28,6 +28,9 @@ I am passionate about building AI systems that can accelerate scientific discove
 
 ## Publications
 
+**[Achieving Zero-Eigenvalue Exceptional Points in Non-Hermitian Metasurfaces via Reinforcement Learning](https://doi.org/10.1002/advs.79092)**<br>
+*Advanced Science*, 2026 · [PDF](https://advanced.onlinelibrary.wiley.com/doi/epdf/10.1002/advs.79092) · [DOI 10.1002/advs.79092](https://doi.org/10.1002/advs.79092)
+
 <table>
 <tr>
 <td width="30" align="center">📄</td>
@@ -35,7 +38,7 @@ I am passionate about building AI systems that can accelerate scientific discove
 
 **Imaging-101: Benchmarking LLM Agents for Scientific Computational Imaging Problems**
 <br>Siyi Chen, **Jiahe Ying**, Yixuan Jia, Yuxuan Gu, Enze Ye, Weimin Bai, Zhijun Zeng, Shaochi Ren, Binhong Gao, Yubing Li, Tianhan Zhang, He Sun*
-<br>*Submitted to ICCP 2026*
+<br>*ICCP 2026*
 <br>A benchmark of 57 expert-verified computational imaging tasks spanning six scientific domains, with a standardized four-stage pipeline and three evaluation tracks probing distinct agent capabilities.
 <br>[![Paper](https://img.shields.io/badge/PDF-Download-red?style=flat-square&logo=adobeacrobatreader)](https://github.com/starpacker/starpacker/raw/main/papers/Imaging-101.pdf) [![OpenReview](https://img.shields.io/badge/OpenReview-WGVeXTvxgM-b31b1b?style=flat-square)](https://openreview.net/forum?id=WGVeXTvxgM) [![Code](https://img.shields.io/badge/Code-inverse__benchmark-blue?style=flat-square&logo=github)](https://github.com/starpacker/inverse_benchmark)
 

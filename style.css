@@ -1,0 +1,269 @@
+:root {
+  --ink: #19232a;
+  --red: #bc3919;
+  --line: #cccac1;
+  --paper: #faf9f4;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  max-width: 1110px;
+  margin: auto;
+  padding: 0 6%;
+  font:
+    16px/1.55 Arial,
+    sans-serif;
+}
+header,
+footer,
+nav,
+.contact,
+.resources {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+header,
+footer {
+  justify-content: space-between;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+header svg {
+  display: block;
+}
+a,
+summary {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+a:hover,
+summary:hover,
+.resources a,
+.cn,
+article:first-of-type .label {
+  color: var(--red);
+}
+nav,
+footer,
+.contact,
+.resources,
+summary {
+  font-size: 14px;
+  font-weight: 500;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  align-items: center;
+  padding: 54px 0 68px;
+}
+.label,
+figcaption {
+  font:
+    12px/1.7 "Courier New",
+    monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+h1,
+h2,
+h3,
+.cn {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.08;
+}
+h1 {
+  font-size: clamp(68px, 8.9vw, 116px);
+  letter-spacing: -0.065em;
+  margin: 18px 0 4px;
+}
+.cn {
+  font:
+    28px "Noto Serif CJK SC",
+    serif;
+  letter-spacing: 0.23em;
+}
+.hero p {
+  font-size: 18px;
+  max-width: 440px;
+  margin: 23px 0 29px;
+  color: #41494d;
+}
+.contact a,
+.resources a {
+  border-bottom: 1px solid;
+  padding-bottom: 2px;
+}
+figure {
+  margin: 0;
+  text-align: center;
+}
+figure svg {
+  width: 100%;
+  display: block;
+  transform: rotate(-12deg);
+}
+#surface {
+  fill: none;
+  stroke-width: 0.73;
+}
+figcaption {
+  font-size: 10px;
+  color: #636669;
+}
+h2 {
+  font-size: clamp(36px, 4vw, 54px);
+  letter-spacing: -0.045em;
+  border-bottom: 1px solid;
+  padding-bottom: 20px;
+}
+section + section {
+  padding: 20px 0 55px;
+}
+article {
+  display: grid;
+  grid-template-columns: 23% 1fr;
+  padding: 31px 0;
+  border-bottom: 1px solid var(--line);
+}
+article .label {
+  padding: 5px 20px 0 0;
+}
+h3 {
+  font-size: clamp(25px, 2.4vw, 32px);
+  letter-spacing: -0.022em;
+  line-height: 1.17;
+  text-wrap: pretty;
+}
+article p,
+.proj-desc,
+small {
+  font-size: 15px;
+  color: #535b60;
+  margin: 12px 0 0;
+}
+.me,
+.proj-name {
+  font-weight: bold;
+  color: var(--ink);
+}
+.equal {
+  vertical-align: super;
+  font-size: 0.72em;
+}
+.resources {
+  gap: 10px 21px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.resources a:hover {
+  color: var(--ink);
+}
+article details,
+small {
+  display: block;
+  margin-top: 14px;
+}
+small {
+  font-size: 13px;
+}
+#projects details,
+footer {
+  border-bottom: 1px solid var(--line);
+}
+#projects summary {
+  list-style: none;
+  font:
+    25px Georgia,
+    serif;
+  padding: 22px 0;
+}
+#projects summary:after {
+  content: "+";
+  float: right;
+  color: var(--red);
+}
+#projects details[open] summary:after {
+  content: "−";
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  padding-bottom: 28px;
+  overflow-wrap: anywhere;
+}
+.project-card:hover .proj-name {
+  color: var(--red);
+}
+.proj-desc {
+  margin-top: 4px;
+}
+footer {
+  border-top: 1px solid;
+  padding: 28px 0;
+}
+@media (max-width: 760px) {
+  nav {
+    gap: 15px;
+    font-size: 13px;
+  }
+  header {
+    padding: 14px 0;
+    gap: 8px;
+  }
+  header svg {
+    width: 32px;
+  }
+  .hero,
+  article,
+  .grid {
+    grid-template-columns: 100%;
+  }
+  .hero {
+    padding: 40px 0 30px;
+  }
+  .hero p {
+    font-size: 16px;
+    margin: 16px 0;
+  }
+  h1 {
+    font-size: 17vw;
+  }
+  .cn {
+    font-size: 22px;
+  }
+  figure {
+    width: min(100%, 410px);
+    margin: 22px auto 0;
+  }
+  .label {
+    font-size: 10px;
+  }
+  article .label {
+    margin-bottom: 10px;
+  }
+  article br {
+    display: none;
+  }
+  article br:after {
+    content: " ";
+  }
+  article .label {
+    display: flex;
+    gap: 10px;
+  }
+  section + section {
+    padding-bottom: 30px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
