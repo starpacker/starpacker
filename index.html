@@ -11,40 +11,38 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body id="top">
-    <header>
-      <a href="#top" aria-label="Jiahe Ying home"
-        ><svg
-          width="42"
-          height="42"
-          viewBox="-21 -21 42 42"
-          fill="none"
-          stroke="currentColor"
+    <div class="sky">
+      <header>
+        <a class="brand" href="#top" aria-label="Jiahe Ying home"
+          ><svg
+            width="36"
+            height="36"
+            viewBox="-20 -20 40 40"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+          >
+            <ellipse rx="18" ry="7" transform="rotate(0)" />
+            <ellipse rx="18" ry="7" transform="rotate(60)" />
+            <ellipse rx="18" ry="7" transform="rotate(120)" />
+            <circle r="2" fill="currentColor" /></svg
+          >Jiahe Ying</a
         >
-          <ellipse rx="19" ry="7" transform="rotate(0)" />
-          <ellipse rx="19" ry="7" transform="rotate(30)" />
-          <ellipse rx="19" ry="7" transform="rotate(60)" />
-          <ellipse rx="19" ry="7" transform="rotate(90)" />
-          <ellipse rx="19" ry="7" transform="rotate(120)" />
-          <ellipse rx="19" ry="7" transform="rotate(150)" />
-          <circle r="4" fill="#de401f" stroke="none" /></svg
-      ></a>
-      <nav>
-        <a href="#publications">Publications</a><a href="#projects">Projects</a
-        ><a href="#education">Education</a>
-      </nav>
-    </header>
-    <main>
+        <nav>
+          <a href="#publications">Publications</a
+          ><a href="#projects">Projects</a><a href="#education">Education</a>
+        </nav>
+      </header>
+
       <section class="hero" id="about">
-        <div>
-          <div class="label">
-            School of Physics &nbsp; / &nbsp; Peking University
-          </div>
+        <div class="intro">
+          <div class="eyebrow">Peking University <i></i> School of Physics</div>
           <h1>Jiahe Ying</h1>
-          <div class="cn" lang="zh">应嘉禾</div>
+          <div lang="zh" class="cn">应嘉禾</div>
           <p>
-            I’m a physics undergraduate at Peking University. I study how
-            machines can design optical structures, reconstruct images and learn
-            from biological systems.
+            I’m a physics undergraduate working on AI for science, from
+            designing optical metasurfaces to reconstructing images and modeling
+            proteins.
           </p>
           <div class="contact">
             <a href="mailto:2300012440@stu.pku.edu.cn"
@@ -76,22 +74,43 @@
             ></a>
           </div>
         </div>
+
         <figure>
-          <svg
-            viewBox="-270 -208 540 416"
+          <canvas
+            id="surface"
+            width="1400"
+            height="1000"
             role="img"
-            aria-label="Two sheets of the square root function meeting at a branch point"
-          >
-            <g id="surface"></g>
-            <circle r="5" fill="#e14420" />
-          </svg>
+            aria-label="Riemann surface of the square root. Drag horizontally to rotate."
+          ></canvas>
           <figcaption>
-            Fig. 01 &nbsp; / &nbsp; Square-root branch point
+            <span id="turn"> w² = z </span
+            ><button
+              type="button"
+              id="orbit"
+              title="Follow a point around the branch point"
+            >
+              Trace orbit</button
+            ><button type="button" id="reset">Reset</button>
           </figcaption>
         </figure>
       </section>
+    </div>
+    <main>
       <section id="publications">
-        <h2>Publications</h2>
+        <div class="heading">
+          <h2>Publications</h2>
+          <div
+            class="filters"
+            role="group"
+            aria-label="Filter publications"
+            hidden
+          >
+            <button aria-pressed="true">All</button
+            ><button aria-pressed="false">Published</button
+            ><button aria-pressed="false">Preprints</button>
+          </div>
+        </div>
         <article>
           <div class="label">
             Advanced Science<br />
@@ -104,6 +123,52 @@
                 Metasurfaces via Reinforcement Learning</a
               >
             </h3>
+            <p>
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Shao/Xinyuan"
+                >Xinyuan Shao</a
+              >,
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Peng/Peixi"
+                >Peixi Peng</a
+              >,
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Ying/Jiahe"
+                ><strong class="me">Jiahe Ying</strong></a
+              >,
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Chen/Yikun"
+                >Yikun Chen</a
+              >,
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Liu/Zhengchang"
+                >Zhengchang Liu</a
+              >,
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Wu/Xiangrong"
+                >Xiangrong Wu</a
+              >,
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Zheng/Zhipeng"
+                >Zhipeng Zheng</a
+              >,
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Sun/Haonan"
+                >Haonan Sun</a
+              >,
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Feng/Jingxuan"
+                >Jingxuan Feng</a
+              >,
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Tian/Yonghong"
+                >Yonghong Tian</a
+              >,
+              <a
+                href="https://advanced.onlinelibrary.wiley.com/authored-by/Fang/Zheyu"
+                >Zheyu Fang</a
+              >
+            </p>
             <div class="resources">
               <a
                 href="https://advanced.onlinelibrary.wiley.com/doi/epdf/10.1002/advs.79092"
@@ -469,7 +534,7 @@
             </a>
           </div>
         </details>
-        <details>
+        <details open>
           <summary>AI for Physics</summary>
           <div class="grid">
             <a

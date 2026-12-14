@@ -29,6 +29,7 @@ I am passionate about building AI systems that can accelerate scientific discove
 ## Publications
 
 **[Achieving Zero-Eigenvalue Exceptional Points in Non-Hermitian Metasurfaces via Reinforcement Learning](https://doi.org/10.1002/advs.79092)**<br>
+[Xinyuan Shao](https://advanced.onlinelibrary.wiley.com/authored-by/Shao/Xinyuan), [Peixi Peng](https://advanced.onlinelibrary.wiley.com/authored-by/Peng/Peixi), [**Jiahe Ying**](https://advanced.onlinelibrary.wiley.com/authored-by/Ying/Jiahe), [Yikun Chen](https://advanced.onlinelibrary.wiley.com/authored-by/Chen/Yikun), [Zhengchang Liu](https://advanced.onlinelibrary.wiley.com/authored-by/Liu/Zhengchang), [Xiangrong Wu](https://advanced.onlinelibrary.wiley.com/authored-by/Wu/Xiangrong), [Zhipeng Zheng](https://advanced.onlinelibrary.wiley.com/authored-by/Zheng/Zhipeng), [Haonan Sun](https://advanced.onlinelibrary.wiley.com/authored-by/Sun/Haonan), [Jingxuan Feng](https://advanced.onlinelibrary.wiley.com/authored-by/Feng/Jingxuan), [Yonghong Tian](https://advanced.onlinelibrary.wiley.com/authored-by/Tian/Yonghong), [Zheyu Fang](https://advanced.onlinelibrary.wiley.com/authored-by/Fang/Zheyu)<br>
 *Advanced Science*, 2026 · [PDF](https://advanced.onlinelibrary.wiley.com/doi/epdf/10.1002/advs.79092) · [DOI 10.1002/advs.79092](https://doi.org/10.1002/advs.79092)
 
 <table>
